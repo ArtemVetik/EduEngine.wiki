@@ -1,5 +1,6 @@
 Welcome to the EduEngine wiki!
 
+* [Quick Start](https://github.com/ArtemVetik/EduEngine/wiki/Quick-Start)
 * [Architecture Overview](https://github.com/ArtemVetik/EduEngine/wiki/Architecture-Overview)
 
 Modules:
