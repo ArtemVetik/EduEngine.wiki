@@ -25,5 +25,6 @@ To open any of the demo projects from the `SampleProjects` folder, follow these 
 1. Build the engine in Release mode. All demo projects use the release versions of the engine libraries.
 2. Open the demo project's `.sln` file and build the project (the configuration does not matter). A `.dll` file for the demo project will be generated in the `bin` folder.
 3. Launch `EduEngine`. In the first dialog, select the folder with assets, and in the second dialog, specify the path to the demo project's `.dll` file (located in the `bin` folder).
+> Alternative option: use [EduEngineLauncher](https://github.com/ArtemVetik/EduEngineLauncher) to run projects.
 
 After that, the engine editor should open and the resources from the selected project will be loaded.
