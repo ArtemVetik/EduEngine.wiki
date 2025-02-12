@@ -194,7 +194,7 @@ namespace MyProject
         public UIRoot(GameObject parent) : base(parent)
         { }
 
-        public override void OnGameStart()
+        public override void OnAddComponent()
         {
             OverlayUI.Initialize();
         }
