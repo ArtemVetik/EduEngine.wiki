@@ -309,3 +309,4 @@ In progress... _This section will cover the implementation of lighting, cascade 
 * [SkyboxRendering.h](https://github.com/ArtemVetik/EduEngine/blob/main/Modules/RenderEngine/SkyboxRendering.h)
 * [ImGuiD3D12Impl.h](https://github.com/ArtemVetik/EduEngine/blob/main/Modules/RenderEngine/ImGuiD3D12Impl.h)
 * [ParticleSystemD3D12.h](https://github.com/ArtemVetik/EduEngine/blob/main/Modules/RenderEngine/ParticleSystemD3D12.h)
+* [RenderPasses.h](https://github.com/ArtemVetik/EduEngine/blob/main/Modules/RenderEngine/RenderPasses.h)
